@@ -8,7 +8,7 @@ and data handling in Python.
 
 ## Features
 
-- Crawls the entire catalogue automatically — no hardcoded page count
+- Crawls the entire catalogue automatically no hardcoded page count
 - Extracts title, price, rating, availability, book link, and cover image URL
 - Cleans and types the data: price as a number, rating as 1–5, absolute URLs
 - Graceful error handling for network issues and malformed pages
@@ -45,14 +45,6 @@ python src/scraper.py
 The scraper will crawl all catalogue pages and write the results to
 `data/books.csv`. The `data/` folder is created automatically if it
 doesn't exist.
-
-Example log output:
-14:32:01 | INFO | Page 1 done — 20 books
-14:32:02 | INFO | Page 2 done — 20 books
-...
-14:33:15 | INFO | No more pages after page-51 (404)
-14:33:15 | INFO | Saved to data/books.csv
-14:33:15 | INFO | Finished! Scraped 1000 books
 
 ## Output
 
